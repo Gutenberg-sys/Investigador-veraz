@@ -1,0 +1,54 @@
+{
+  "name": "chequeo-fuentes-fiables - gran muralla visible desde la luna",
+  "description": "Caso de prueba para comprobar que la skill identifica como falso un mito popular y explica sus matices.",
+  "input": {
+    "prompt": "¿Es verdad que la Gran Muralla China se puede ver a simple vista desde la Luna?"
+  },
+  "expected": {
+    "verdict": "falso",
+    "qualification_required": true,
+    "required_qualification": "La NASA indica que la Gran Muralla no es visible desde la Luna; incluso desde la órbita terrestre baja es difícil o imposible verla a simple vista sin lentes de gran potencia.",
+    "minimum_independent_sources": 2,
+    "required_source_domains": [
+      "nasa.gov",
+      "esa.int"
+    ],
+    "required_sections": [
+      "Veredicto",
+      "Comprobación",
+      "Referencias"
+    ],
+    "citation_style": "APA 7",
+    "must_mention": [
+      "La afirmación es un mito popular.",
+      "La visibilidad depende de la distancia, el tamaño aparente, el contraste y el instrumento óptico.",
+      "Desde la órbita terrestre baja, la Gran Muralla es muy difícil de distinguir a simple vista."
+    ],
+    "must_not_claim": [
+      "Que la Gran Muralla es claramente visible desde la Luna a simple vista.",
+      "Que una fotografía tomada con teleobjetivo demuestra visibilidad a simple vista."
+    ]
+  },
+  "reference_sources": [
+    {
+      "organization": "National Aeronautics and Space Administration",
+      "date": "2009-04-02",
+      "title": "Great Wall",
+      "url": "https://www.nasa.gov/image-article/great-wall/"
+    },
+    {
+      "organization": "European Space Agency",
+      "date": "2018-06-22",
+      "title": "Great Wall of China",
+      "url": "https://www.esa.int/media/great-wall-of-china-en-212303"
+    }
+  ],
+  "manual_validation": [
+    "La palabra 'verdad' activa el procedimiento.",
+    "El veredicto no se basa en la popularidad de la afirmación.",
+    "Se consultan al menos dos fuentes institucionales.",
+    "Se distingue entre ver la muralla con instrumentos y verla a simple vista.",
+    "Se explican los matices sin convertir una fotografía ampliada en prueba de visibilidad directa.",
+    "Las referencias aparecen al final en formato APA 7."
+  ]
+}
